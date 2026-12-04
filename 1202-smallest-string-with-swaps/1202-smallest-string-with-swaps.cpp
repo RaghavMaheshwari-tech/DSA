@@ -1,40 +1,55 @@
-class DSU {
-    vector<int> parent, rank;
-
-public:
-    DSU(int n) : parent(n), rank(n) {
-        iota(parent.begin(), parent.end(), 0);
-    }
-
-    int find(int x) {
-        while (parent[x] != x) x = parent[x] = parent[parent[x]];
-        return x;
-    }
-
-    void unite(int x, int y) {
-        x = find(x), y = find(y);
-        if (x == y) return;
-        if (rank[x] < rank[y]) swap(x, y);
-        parent[y] = x;  // lower tree goes under the higher one
-        if (rank[x] == rank[y]) rank[x]++;
-    }
-};
-
 class Solution {
 public:
+    //this question is done by dsu, rank by size..
+    int ultimateparent(int x,vector<int>&parent){
+        if(parent[x]==x) return x;
+        return parent[x] = ultimateparent(parent[x],parent);
+    }
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
         int n = s.size();
-        DSU dsu(n);
-        for (auto& pair : pairs) dsu.unite(pair[0], pair[1]);
 
-        vector<int> root(n);  // root[i]: the root of i's group
-        vector<string> letters(n);  // letters[root]: the letters of its group
-        for (int i = 0; i < n; i++) letters[root[i] = dsu.find(i)] += s[i];
-        for (auto& chars : letters) ranges::sort(chars, greater{});  // the smallest letter ends on top
-        for (int i = 0; i < n; i++) {
-            s[i] = letters[root[i]].back();
-            letters[root[i]].pop_back();
+        vector<int>parent(n),rank(n,0);
+        for(int i=0;i<n;i++) parent[i]=i;
+
+        for(int i=0;i<pairs.size();i++){
+            int a=pairs[i][0];
+            int b=pairs[i][1];
+
+            int s=ultimateparent(a,parent);
+            int q=ultimateparent(b,parent);
+
+            if(s==q) continue;
+            else{
+                if(rank[s]>rank[q]){
+                    parent[q]=s;
+                }
+                else if(rank[q]>rank[s]){
+                    parent[s]=q;
+                }
+                else{
+                    parent[q]=s;
+                    rank[s]++;
+                }
+            }
         }
-        return s;
+
+        map<int, priority_queue<int, vector<int>, greater<int>> >mp;
+
+        for(int i=0;i<n;i++){
+            mp[ultimateparent(i,parent)].push(s[i]-'a');
+        }
+
+        string ans;
+
+        for(int i=0;i<n;i++){
+            int x = parent[i];
+            char c = mp[x].top()+'a';
+            mp[x].pop();
+            ans.push_back(c);
+        }
+
+        return ans;
+
+        
     }
 };
