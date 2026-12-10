@@ -22,6 +22,7 @@
 | [1079-letter-tile-possibilities](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1079-letter-tile-possibilities) |
 | [1202-smallest-string-with-swaps](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [1396-design-underground-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1396-design-underground-system) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
@@ -377,6 +378,7 @@
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1396-design-underground-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1396-design-underground-system) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1726-tuple-with-same-product](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1726-tuple-with-same-product) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1743-restore-the-array-from-adjacent-pairs) |
@@ -587,6 +589,7 @@
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1396-design-underground-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1396-design-underground-system) |
 | [2349-design-a-number-container-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2349-design-a-number-container-system) |
 | [2353-design-a-food-rating-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2353-design-a-food-rating-system) |
 ## Persistent Data Structure
