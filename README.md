@@ -30,6 +30,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2353-design-a-food-rating-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2353-design-a-food-rating-system) |
 | [2409-count-days-spent-together](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2409-count-days-spent-together) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2516-take-k-of-each-character-from-left-and-right) |
@@ -294,6 +295,7 @@
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
