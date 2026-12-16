@@ -1,28 +1,24 @@
 class Solution {
 public:
     int maxFrequency(vector<int>& nums, int k) {
-        int n = nums.size();
         sort(nums.begin(),nums.end());
-        long long currSum = 0;
+        int n = nums.size();
+        int ans = 0;
+        int start=0,end=0;
+        long long sum=0;
 
-        int left = 0, right = 0, result = 0;;
+        while(end<n){
+            sum+=nums[end];
 
-        while(right<n){
-
-            currSum += nums[right];
-
-            long long windowSum = 1LL*(right-left+1)*nums[right];
-            long long difference = windowSum-currSum;
-
-            while(difference > k){
-                currSum-=nums[left];
-                left++;
-                difference = 1LL*(right-left+1)*nums[right]-currSum;
-
+            while(nums[end]*1LL*(end-start+1)-sum > k){
+                sum-=nums[start];
+                start++; 
             }
-            result = max(result,right-left+1);
-            right++;
+
+            ans = max(ans,end-start+1);
+            end++;
         }
-        return result;
+
+        return ans;
     }
 };
