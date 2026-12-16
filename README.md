@@ -39,6 +39,7 @@
 | [2982-find-longest-special-substring-that-occurs-thrice-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2982-find-longest-special-substring-that-occurs-thrice-ii) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
+| [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3143-maximum-points-inside-the-square](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3143-maximum-points-inside-the-square) |
 | [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -476,6 +477,7 @@
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3440-reschedule-meetings-for-maximum-free-time-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3440-reschedule-meetings-for-maximum-free-time-ii) |
