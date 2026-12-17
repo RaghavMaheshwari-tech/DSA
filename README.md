@@ -214,6 +214,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3934-smallest-unique-subarray) |
@@ -700,6 +701,7 @@
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3440-reschedule-meetings-for-maximum-free-time-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3440-reschedule-meetings-for-maximum-free-time-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Bit Manipulation
 |  |
