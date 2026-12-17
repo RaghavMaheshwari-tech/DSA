@@ -16,7 +16,7 @@ public:
         }
 
         if(boxes[n-1]=='1') suffix[n-1] = {1,n-1};
-        else suffix[0] = {0,0};
+        else suffix[n-1] = {0,0};
 
         for(int i=n-2;i>=0;i--){
             if(boxes[i]=='1'){
