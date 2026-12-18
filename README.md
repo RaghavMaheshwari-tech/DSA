@@ -210,6 +210,7 @@
 | [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3440-reschedule-meetings-for-maximum-free-time-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3440-reschedule-meetings-for-maximum-free-time-ii) |
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3447-assign-elements-to-groups-with-constraints) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -348,6 +349,7 @@
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3026-maximum-good-subarray-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3026-maximum-good-subarray-sum) |
 | [3356-zero-array-transformation-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3356-zero-array-transformation-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -373,6 +375,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1105,4 +1108,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
