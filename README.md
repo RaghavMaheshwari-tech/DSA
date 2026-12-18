@@ -67,6 +67,7 @@
 | [0769-max-chunks-to-make-sorted](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0856-score-of-parentheses](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1472-design-browser-history](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1472-design-browser-history) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -134,6 +135,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1424-diagonal-traverse-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1424-diagonal-traverse-ii) |
+| [1472-design-browser-history](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1472-design-browser-history) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -657,6 +659,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1396-design-underground-system) |
+| [1472-design-browser-history](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1472-design-browser-history) |
 | [2349-design-a-number-container-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2349-design-a-number-container-system) |
 | [2353-design-a-food-rating-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2353-design-a-food-rating-system) |
 ## Persistent Data Structure
@@ -746,6 +749,7 @@
 | [0382-linked-list-random-node](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0382-linked-list-random-node) |
 | [0725-split-linked-list-in-parts](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0725-split-linked-list-in-parts) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
+| [1472-design-browser-history](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1472-design-browser-history) |
 | [1669-merge-in-between-linked-lists](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1669-merge-in-between-linked-lists) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -959,6 +963,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0146-lru-cache) |
+| [1472-design-browser-history](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1472-design-browser-history) |
 ## Quicksort
 |  |
 | ------- |
@@ -1079,6 +1084,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [1472-design-browser-history](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1472-design-browser-history) |
 ## Number Theory
 |  |
 | ------- |
