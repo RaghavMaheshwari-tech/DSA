@@ -1,28 +1,26 @@
 class Solution {
 public:
     bool checkValidString(string s) {
+        int minOpen=0,maxOpen=0;
 
-        int n = s.size();
-        vector<int>fut(n+2,0);
-        fut[1] = 1;
-
-        for(int idx=n-1;idx>=0;idx--){
-            vector<int>curr(n+2,0);
-            for(int count=n;count>0;count--){
-
-                if(s[idx]=='('){
-                    curr[count] = fut[count+1];
-                }
-                else if(s[idx]==')'){
-                    curr[count] = fut[count-1];
-                }
-                else{
-                    curr[count] = fut[count+1] || fut[count-1] || fut[count];
-                }
+        for(char c:s){
+            if(c=='('){
+                minOpen++;
+                maxOpen++;
             }
-            fut = curr;
+            else if(c==')'){
+                minOpen--;
+                maxOpen--;
+            }
+            else{
+                minOpen--;
+                maxOpen++;
+            }
+
+            if(maxOpen<0) return 0;
+            if(minOpen<0) minOpen=0;
         }
 
-        return fut[1];
+        return minOpen==0;
     }
 };
