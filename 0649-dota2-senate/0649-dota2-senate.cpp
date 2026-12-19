@@ -1,47 +1,25 @@
 class Solution {
 public:
-    void removeSenator(string &senate, char ch, vector<bool>& removed, int idx){
-
-        int x = (idx-1+senate.size())%senate.size();
-
-        while(idx!=x){
-            if(senate[idx]==ch && removed[idx]){
-                removed[idx]=0;
-                break;
-            }
-
-            idx = (idx+1)%senate.size();
-        }
-    }
     string predictPartyVictory(string senate) {
+        queue<int>q1,q2;
         int n = senate.size();
-        vector<bool>removed(n,1);
-        int r=0,d=0;
 
-        for(char c : senate){
-            if(c=='R') r++;
-            else d++;
+        for(int i=0;i<n;i++){
+            if(senate[i]=='R') q1.push(i);
+            else q2.push(i);
         }
 
-        int i=0;
-        while(r>0 && d>0){
+        while(!q1.empty() && !q2.empty()){
 
-            if(removed[i]){
+            int r1 = q1.front();
+            q1.pop();
+            int d1 = q2.front();
+            q2.pop();
 
-                if(senate[i]=='R'){
-                    removeSenator(senate,'D',removed, (i+1)%n);
-                    d--;
-                }
-                else{
-                    removeSenator(senate,'R', removed, (i+1)%n);
-                    r--;
-                }
-            }
-
-            i = (i+1)%n;
-
+            if(r1<d1) q1.push(r1+n);
+            else q2.push(d1+n);
         }
 
-        return (r>d)? "Radiant":"Dire";
+        return (q1.size()>q2.size())? "Radiant":"Dire";
     }
 };
