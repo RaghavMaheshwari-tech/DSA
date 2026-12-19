@@ -1,15 +1,22 @@
 class Solution {
 public:
-    int josephus(int n, int k){
-        if(n==1) return 0;
-
-        int idx = josephus(n-1,k);
-        idx = (idx+k)%n;
-
-        return idx;
-    }
-
     int findTheWinner(int n, int k) {
-        return josephus(n,k)+1;
+        queue<int>q;
+        for(int i=1;i<=n;i++) q.push(i);
+
+        while(q.size()>1){
+
+            int x = k%q.size();
+            if(x==0) x= q.size();
+
+            while(--x){
+                q.push(q.front());
+                q.pop();
+            }
+            q.pop();
+        }
+
+        return q.front();
+
     }
 };
