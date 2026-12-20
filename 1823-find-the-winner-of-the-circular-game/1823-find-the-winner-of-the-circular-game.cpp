@@ -1,22 +1,11 @@
 class Solution {
 public:
+    int josephus(int n, int k){
+        if(n==1) return 0;//i cant return 1 bcoz in math modulo works on 0-based indexing 0 to n-1;
+        return (josephus(n-1,k)+k)%n;
+    }
+
     int findTheWinner(int n, int k) {
-        queue<int>q;
-        for(int i=1;i<=n;i++) q.push(i);
-
-        while(q.size()>1){
-
-            int x = k%q.size();
-            if(x==0) x= q.size();
-
-            while(--x){
-                q.push(q.front());
-                q.pop();
-            }
-            q.pop();
-        }
-
-        return q.front();
-
+        return josephus(n,k)+1;
     }
 };
