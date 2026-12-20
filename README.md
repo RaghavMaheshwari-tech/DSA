@@ -207,6 +207,7 @@
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3143-maximum-points-inside-the-square](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3143-maximum-points-inside-the-square) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3254-find-the-power-of-k-size-subarrays-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3356-zero-array-transformation-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3356-zero-array-transformation-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -650,6 +651,7 @@
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [2982-find-longest-special-substring-that-occurs-thrice-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2982-find-longest-special-substring-that-occurs-thrice-ii) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
+| [3254-find-the-power-of-k-size-subarrays-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 | [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
