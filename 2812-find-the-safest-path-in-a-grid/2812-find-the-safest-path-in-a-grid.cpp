@@ -10,7 +10,7 @@ public:
 
     void filling(vector<vector<int>>& grid){
 
-        priority_queue<pair<int,pair<int,int>> , vector<pair<int,pair<int,int>> >, greater<pair<int,pair<int,int>>> >q;
+        queue<pair<int,pair<int,int>> >q;
 
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
@@ -23,7 +23,7 @@ public:
         }
 
         while(!q.empty()){
-            auto [curr_distance,point] = q.top();
+            auto [curr_distance,point] = q.front();
             q.pop();
 
             auto [x,y] = point;
