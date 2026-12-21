@@ -8,14 +8,11 @@ public:
 
             for(int j=i+1;j<n;j++){
                 double val = (double)arr[i]/arr[j];
-                if(pq.size()<k) pq.push({val,{arr[i],arr[j]}});
-                else{
-                    if(pq.top().first>val){
-                        pq.pop();
-                        pq.push({val,{arr[i],arr[j]}});
-                    }
-                }
+                pq.push({val,{arr[i],arr[j]}});
+                if(pq.size()>k) pq.pop();
             }
+
+            
         }
 
         return {pq.top().second.first,pq.top().second.second};
