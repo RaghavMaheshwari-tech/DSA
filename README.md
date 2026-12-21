@@ -183,6 +183,7 @@
 | [2353-design-a-food-rating-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2353-design-a-food-rating-system) |
 | [2364-count-number-of-bad-pairs](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
+| [2439-minimize-maximum-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2439-minimize-maximum-of-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -257,6 +258,7 @@
 | [2187-minimum-time-to-complete-trips](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2187-minimum-time-to-complete-trips) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2439-minimize-maximum-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2439-minimize-maximum-of-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2594-minimum-time-to-repair-cars](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2594-minimum-time-to-repair-cars) |
@@ -357,6 +359,7 @@
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2017-grid-game](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2017-grid-game) |
 | [2256-minimum-average-difference](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2256-minimum-average-difference) |
+| [2439-minimize-maximum-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2439-minimize-maximum-of-array) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3026-maximum-good-subarray-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3026-maximum-good-subarray-sum) |
 | [3356-zero-array-transformation-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3356-zero-array-transformation-ii) |
@@ -381,6 +384,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
+| [2439-minimize-maximum-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2439-minimize-maximum-of-array) |
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -509,6 +513,7 @@
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2285-maximum-total-importance-of-roads](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2439-minimize-maximum-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2439-minimize-maximum-of-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
