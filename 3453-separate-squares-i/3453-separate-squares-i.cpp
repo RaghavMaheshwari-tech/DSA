@@ -15,7 +15,7 @@ public:
 
             if(y>=final_y) break;
 
-            double y_len = ((double)(y+len)>=final_y)? final_y-y:(double)len;
+            double y_len = ((double)y+len>=final_y)? final_y-y:(double)len;
 
             area += 1LL*len*y_len;
         }
@@ -26,21 +26,19 @@ public:
 
     double separateSquares(vector<vector<int>>& squares) {
         int n = squares.size();
+        sort(squares.begin(),squares.end(), comp);
+
         double start=squares[0][1];
-        double end=squares[0][1]+squares[0][2];
+        double end=(double)squares[0][1]+squares[0][2];
+        double total_area=0;
+        double ans =end;
 
         for(int i=1;i<n;i++){
             start = min(start,(double)squares[i][1]);
             end = max(end,(double)squares[i][1]+squares[i][2]);
         }
 
-        sort(squares.begin(),squares.end(), comp);
-
-        double total_area=0;
-
         for(int i=0;i<n;i++) total_area+=1LL*squares[i][2]*squares[i][2];
-
-        double ans =end;
 
         while(end-start>0.00001){
             double mid = start+(end-start)/2;
