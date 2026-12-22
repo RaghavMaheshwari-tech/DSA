@@ -10,32 +10,29 @@
  */
 class Solution {
 public:
-
-    int n=0;
-    ListNode* tail;
-    ListNode* tail2;
-
+    ListNode* root;
+    int x =0;
     Solution(ListNode* head) {
-        tail2 = head;
-        tail = tail2;
+        root = head;
+        ListNode * temp=head;
 
-        while(tail){
-            n++;
-            tail = tail->next;
+        while(temp){
+            x++;
+            temp=temp->next;
         }
-        
     }
     
     int getRandom() {
-        tail = tail2;
+        int y = (rand()) % x;
 
-        int x = rand() % n;
-        
-        while(x--){
-            tail = tail->next;
+        ListNode * temp = root;
+
+        while(y>0 && y--){
+            temp = temp->next;
         }
 
-        return tail->val;
+        if(temp) return temp->val;
+        else return root->val;
     }
 };
 
