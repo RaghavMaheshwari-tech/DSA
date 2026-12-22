@@ -2,76 +2,72 @@ class LRUCache {
 public:
     class Node{
         public:
-        int val;
-        Node *prev,*next;
+        int val,keyyy;
+        Node *next,*prev;
 
-        Node(int data){
-            val = data;
-            prev=NULL;
-            next=NULL;
+        Node(int x, int y){
+            this->val = x;
+            this->keyyy = y;
+            this->next = NULL;
+            this->prev =NULL;
         }
     };
 
-    int size;
-    map<int,Node*>mp;//key ->root
-    map<Node*,int>mp2;//root->key
-
-    Node *head,*tail;
+    int len;
+    unordered_map<int,Node*>mp;
+    Node*head;
+    Node*tail;
 
     LRUCache(int capacity) {
-        size = capacity;
-        head = new Node(-1);
-        tail = new Node(-1);
-        head->next =tail;
-        tail->prev = head;
+        len = capacity;
+        head = new Node(-1,-1);
+        tail = new Node(-1,-1);
+        head->next = tail;
+        tail->prev=head;
     }
 
-    void deletion(Node *root){
-        root->prev->next=root->next;
-        root->next->prev=root->prev;
-        root->next=NULL;
-        root->prev=NULL;
-        int key = mp2[root];
-        mp2.erase(root);
-        mp.erase(key);
+    void insertion(Node* hp){
+        hp->next = head->next;
+        head->next->prev = hp;
+        hp->prev = head;
+        head->next = hp;
     }
 
-    void insertion(int key, int val){
-        Node* root= new Node(val);
-        root->next = head->next;
-        root->prev = head;
-        head->next->prev=root;
-        head->next=root;
-        mp2[root] =key;
-        mp[key] = root;
+    void deletion(Node * temp){
+        temp->prev->next = temp->next;
+        temp->next->prev = temp->prev;
     }
     
     int get(int key) {
-        if(mp.find(key)==mp.end()){
-            return -1;
-        }
+        if(mp.find(key)==mp.end()) return -1;
 
-        Node *root = mp[key];
-        deletion(root);
-        insertion(key,root->val);
+        deletion(mp[key]);
+        insertion(mp[key]);
 
-        return root->val;
+        return mp[key]->val;
     }
     
     void put(int key, int value) {
         
         if(mp.find(key)==mp.end()){
-            if(size==0){
+            //new insertion
+            if(len==0){
+                int pq = tail->prev->keyyy;
+                mp.erase(pq);
                 deletion(tail->prev);
-                size++;
+                len++;
             }
-            insertion(key,value);
-            size--;
+
+            len--;
+            Node *hp = new Node(value,key);
+            mp[key] = hp;
+            insertion(hp);
         }
         else{
-            Node *root = mp[key];
-            deletion(root);
-            insertion(key,value);
+            Node *hp = mp[key];
+            hp->val = value;
+            deletion(hp);
+            insertion(hp);
         }
     }
 };
