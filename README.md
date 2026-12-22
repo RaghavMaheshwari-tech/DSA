@@ -54,6 +54,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -323,6 +324,7 @@
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3433-count-mentions-per-user](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3433-count-mentions-per-user) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3886-sum-of-sortable-integers) |
@@ -484,6 +486,7 @@
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3447-assign-elements-to-groups-with-constraints) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Counting
@@ -500,6 +503,7 @@
 | [3035-maximum-palindromes-after-operations](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3035-maximum-palindromes-after-operations) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
@@ -534,6 +538,7 @@
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3440-reschedule-meetings-for-maximum-free-time-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3440-reschedule-meetings-for-maximum-free-time-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
