@@ -216,6 +216,7 @@
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3356-zero-array-transformation-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3356-zero-array-transformation-ii) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3424-minimum-cost-to-make-arrays-identical) |
@@ -403,6 +404,7 @@
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3693-climbing-stairs-ii) |
@@ -430,6 +432,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2698-find-the-punishment-number-of-an-integer) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -629,6 +632,7 @@
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3372-maximize-the-number-of-target-nodes-after-connecting-trees-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -765,6 +769,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1155,4 +1160,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Bitmask
+|  |
+| ------- |
+| [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 <!---LeetCode Topics End-->
