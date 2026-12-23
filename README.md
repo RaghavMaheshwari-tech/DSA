@@ -198,6 +198,7 @@
 | [2747-count-zero-request-servers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2850-minimum-moves-to-spread-stones-over-grid) |
 | [2861-maximum-number-of-alloys](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2861-maximum-number-of-alloys) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -400,6 +401,7 @@
 | [2439-minimize-maximum-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2439-minimize-maximum-of-array) |
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
+| [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2850-minimum-moves-to-spread-stones-over-grid) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -432,6 +434,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2698-find-the-punishment-number-of-an-integer) |
+| [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2850-minimum-moves-to-spread-stones-over-grid) |
 | [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 ## Hash Table
 |  |
@@ -599,6 +602,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2661-first-completely-painted-row-or-column](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2661-first-completely-painted-row-or-column) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2850-minimum-moves-to-spread-stones-over-grid) |
 | [3030-find-the-grid-of-region-average](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3030-find-the-grid-of-region-average) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3665-twisted-mirror-path-count) |
@@ -766,6 +770,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2568-minimum-impossible-or](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2568-minimum-impossible-or) |
+| [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2850-minimum-moves-to-spread-stones-over-grid) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
@@ -1163,5 +1168,6 @@
 ## Bitmask
 |  |
 | ------- |
+| [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2850-minimum-moves-to-spread-stones-over-grid) |
 | [3376-minimum-time-to-break-locks-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 <!---LeetCode Topics End-->
