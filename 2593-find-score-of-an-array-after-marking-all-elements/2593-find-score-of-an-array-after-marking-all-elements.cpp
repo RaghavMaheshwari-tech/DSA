@@ -4,8 +4,7 @@ public:
         int n = nums.size();
         
         priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>>pq;
-
-        vector<int>visited(n,0);
+        vector<bool>visited(n,0);
 
         for(int i=0;i<n;i++) pq.push({nums[i],i});
 
