@@ -16,14 +16,13 @@ public:
 
         while(k--){
 
-            while(start<n && w>=temp[start].first) {
+            while(start<n && ans>=temp[start].first) {
                 pq.push({temp[start].second,temp[start].first});
                 start++;
             }
 
             if(!pq.empty()){
                 ans+=pq.top().first;
-                w = w+pq.top().first;
                 pq.pop();
             }
             else return ans;
