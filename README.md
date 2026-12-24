@@ -196,6 +196,7 @@
 | [2560-house-robber-iv](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2568-minimum-impossible-or](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2568-minimum-impossible-or) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2594-minimum-time-to-repair-cars](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2594-minimum-time-to-repair-cars) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
@@ -323,6 +324,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2747-count-zero-request-servers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2747-count-zero-request-servers) |
@@ -485,6 +487,7 @@
 | [2364-count-number-of-bad-pairs](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2661-first-completely-painted-row-or-column](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2661-first-completely-painted-row-or-column) |
 | [2747-count-zero-request-servers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2747-count-zero-request-servers) |
@@ -688,6 +691,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2349-design-a-number-container-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2349-design-a-number-container-system) |
 | [2353-design-a-food-rating-system](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2353-design-a-food-rating-system) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3092-most-frequent-ids](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3092-most-frequent-ids) |
@@ -850,6 +854,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3360-stone-removal-game](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3360-stone-removal-game) |
 | [3433-count-mentions-per-user](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3433-count-mentions-per-user) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
