@@ -119,6 +119,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0463-island-perimeter) |
+| [0502-ipo](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0502-ipo) |
 | [0523-continuous-subarray-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0525-contiguous-array) |
 | [0769-max-chunks-to-make-sorted](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0769-max-chunks-to-make-sorted) |
@@ -297,6 +298,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0502-ipo](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0502-ipo) |
 | [0769-max-chunks-to-make-sorted](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0826-most-profit-assigning-work](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0826-most-profit-assigning-work) |
@@ -522,6 +524,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0011-container-with-most-water) |
+| [0502-ipo](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0502-ipo) |
 | [0649-dota2-senate](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0769-max-chunks-to-make-sorted) |
@@ -668,6 +671,7 @@
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [0502-ipo](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0502-ipo) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1424-diagonal-traverse-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1424-diagonal-traverse-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
