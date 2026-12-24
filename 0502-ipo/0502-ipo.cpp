@@ -2,7 +2,7 @@ class Solution {
 public:
     int findMaximizedCapital(int k, int w, vector<int>& profits, vector<int>& capital) {
         int n = profits.size();
-        priority_queue<pair<int,int>>pq;
+        priority_queue<int>pq;
         vector<pair<int,int>>temp(n);
 
         for(int i=0;i<n;i++){
@@ -17,12 +17,12 @@ public:
         while(k--){
 
             while(start<n && ans>=temp[start].first) {
-                pq.push({temp[start].second,temp[start].first});
+                pq.push(temp[start].second);
                 start++;
             }
 
             if(!pq.empty()){
-                ans+=pq.top().first;
+                ans+=pq.top();
                 pq.pop();
             }
             else return ans;
