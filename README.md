@@ -237,6 +237,7 @@
 | [3440-reschedule-meetings-for-maximum-free-time-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3440-reschedule-meetings-for-maximum-free-time-ii) |
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3447-assign-elements-to-groups-with-constraints) |
 | [3453-separate-squares-i](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3453-separate-squares-i) |
+| [3478-choose-k-elements-with-maximum-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3478-choose-k-elements-with-maximum-sum) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -344,6 +345,7 @@
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3433-count-mentions-per-user](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3433-count-mentions-per-user) |
+| [3478-choose-k-elements-with-maximum-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3478-choose-k-elements-with-maximum-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -708,6 +710,7 @@
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3092-most-frequent-ids](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3092-most-frequent-ids) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
+| [3478-choose-k-elements-with-maximum-sum](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3478-choose-k-elements-with-maximum-sum) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sliding Window
