@@ -175,6 +175,7 @@
 | [1861-rotating-the-box](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1861-rotating-the-box) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1882-process-tasks-using-servers](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1882-process-tasks-using-servers) |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2017-grid-game](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2017-grid-game) |
 | [2054-two-best-non-overlapping-events](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2054-two-best-non-overlapping-events) |
@@ -320,6 +321,7 @@
 | [1686-stone-game-vi](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1686-stone-game-vi) |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1727-largest-submatrix-with-rearrangements) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [2054-two-best-non-overlapping-events](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RaghavMaheshwari-tech/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
